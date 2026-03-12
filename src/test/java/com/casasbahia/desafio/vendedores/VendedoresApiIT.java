@@ -25,7 +25,6 @@ class VendedoresApiIT {
     @Test
     void deveCriarVendedorEProcessarErroAssincronoParaPJComCPF() throws Exception {
 
-        // POST payload (parece correto, mas é inválido)
         String payload = """
             {
               "nome": "Empresa XPTO",
